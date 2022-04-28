@@ -24,7 +24,7 @@ Now, inside the arrays you can add comma seperated text objects, just like the o
 used in the `/tellraw` in-game command. 
 You can find more information on creating these text objects [on the wiki](https://minecraft.fandom.com/wiki/Raw_JSON_text_format).
 
-## API
+# API
 There is also an API for adding entries at runtime (which won't be added to JSON)
 
 In `fabric.mod.json` or `quilt.mod.json` add a new entrypoint under the key of `main-menu-credits` pointing to your class implementing `MainMenuCreditsAPI`
