@@ -22,7 +22,7 @@ Create the file `.minecraft/config/isxander-main-menu-credits.json` and copy thi
 
 Now, inside the arrays you can add comma seperated text objects, just like the ones
 used in the `/tellraw` in-game command. 
-You can find more information on creating these text objects [on the wiki](https://minecraft.fandom.com/wiki/Raw_JSON_text_format).
+You can find more information on creating these text objects [on the minecraft wiki](https://minecraft.fandom.com/wiki/Raw_JSON_text_format).
 
 # API
 There is also an API for adding entries at runtime (which won't be added to JSON)
