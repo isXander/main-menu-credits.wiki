@@ -1,4 +1,4 @@
-# JSON Documentation
+# JSON
 Configuring with JSON is very easy, and can be used for modpack creators etc.
 
 Create the file `.minecraft/config/isxander-main-menu-credits.json` and copy this (or let it generate it for you on first launch)
