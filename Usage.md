@@ -5,21 +5,40 @@ Create the file `.minecraft/config/isxander-main-menu-credits.json` and copy thi
 
 ```json
 {
-  "top_left": [
+  "title_screen": {
+    "top_left": [
     
-  ],
-  "top_right": [
+    ],
+    "top_right": [
     
-  ],
-  "bottom_left": [
+    ],
+    "bottom_left": [
     
-  ],
-  "bottom_right": [
+    ],
+    "bottom_right": [
     
-  ],
-  "mod_blacklist": [
+    ],
+    "mod_blacklist": [
 
-  ]
+    ]
+  },
+  "pause_menu": {
+    "top_left": [
+    
+    ],
+    "top_right": [
+    
+    ],
+    "bottom_left": [
+    
+    ],
+    "bottom_right": [
+    
+    ],
+    "mod_blacklist": [
+
+    ]
+  }
 }
 ```
 
@@ -49,7 +68,7 @@ within your class, you can return a list of `Text` objects that will be displaye
 ```java
 public class MyMainMenuCredits implements MainMenuCreditsAPI {
     @Override
-    public List<Text> getTopLeft() {
+    public List<Text> getTitleScreenTopLeft() {
         return Lists.newArrayList(new LiteralText("Hello!"));
     }
 }
