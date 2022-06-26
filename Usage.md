@@ -5,7 +5,7 @@ Create the file `.minecraft/config/isxander-main-menu-credits.json` and copy thi
 
 ```json
 {
-  "title_screen": {
+  "main_menu": {
     "top_left": [
     
     ],
